@@ -2,6 +2,16 @@
 
 Ты работаешь только в проекте `serpukhov-2026-trip` — отдельном публичном сайте короткого семейного маршрута Москва → Серпухов → Москва.
 
+## Website design
+
+UI route v1.7: интервью до макетов, модель. product-design-ux/marketing-launch → контент/карта страниц, SEO → design-atlas.
+MotionSites: find & send 3–5 links + uses in chat before mockups/code even if delegated.
+15–25→6–8, log, 6+ отрисованных направлений, ссылки. Жди выбора/явной делегации.
+Motion→frontend-design, admin/CRM/dashboard→ui-ux-pro-max.
+21st aiGenerationEnabled→21st-ai, generated HTML draft.
+web-interface-guidelines frontend-responsive-layout-audit responsive-qa-gate web-ui-verify ui-change-proof.
+Lead/event→live.
+
 ## Code quality
 
 <!-- ponytail:start -->

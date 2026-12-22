@@ -5,6 +5,8 @@ description: Select and document a product-specific visual direction from approv
 
 # Design Atlas
 
+For website design, follow the current shared Design Atlas first. Read [MotionSites](references/motionsites.md) and show 3-5 direct examples in chat before mockups and code even when delegated. The shared website route supersedes older visual selection counts and timing below.
+
 Turn reference material into a small, explicit design decision — not a collage
 of fashionable components. Use after `product-design-ux` and before
 `ui-ux-pro-max`/`frontend-design` when a new visual direction is open.
