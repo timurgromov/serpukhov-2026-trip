@@ -2,6 +2,16 @@
 
 Ты работаешь только в проекте `serpukhov-2026-trip` — отдельном публичном сайте короткого семейного маршрута Москва → Серпухов → Москва.
 
+## Code quality
+
+<!-- ponytail:start -->
+Ponytail 1.1.0. Code/bugs: `ponytail`; hard bugs: `diagnosing-bugs`;
+review/audit: `ponytail-review`/`ponytail-audit`; domain/design:
+`domain-modeling`/`codebase-design`; session retro: `retro`; explicit `$autopilot` for large builds.
+Use `ruslan-project-workflows:<skill>` or `~/.codex/skills/<skill>/SKILL.md`.
+Follow project checks, `TASKS.md` and release rules.
+<!-- ponytail:end -->
+
 ## Hard Rules
 
 - Не добавлять точный домашний адрес: публичная стартовая точка — только район Солнцево.
